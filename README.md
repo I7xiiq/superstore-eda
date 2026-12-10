@@ -35,7 +35,7 @@ A deep-dive Exploratory Data Analysis (EDA) on the **Sample Superstore** retail 
 
 A standalone, zero-dependency, print-ready HTML report summarizing all 7 core questions, 7 bonus analyses, exact code cells, inline charts, and recommendations is hosted via GitHub Pages:
 
-> **View Live Report:** `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`
+> **View Live Report:** `https://github.com/I7xiiq/superstore-eda.git`
 
 ---
 
